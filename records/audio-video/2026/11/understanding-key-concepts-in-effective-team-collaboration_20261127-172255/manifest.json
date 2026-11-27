@@ -1,0 +1,32 @@
+{
+  "title": "Understanding Key Concepts in Effective Team Collaboration",
+  "output_path": "records/audio-video/2026/11/understanding-key-concepts-in-effective-team-collaboration_20261127-172255/index.html",
+  "metadata": {
+    "source_type": "link",
+    "source_url": "https://www.rednote.com/discovery/item/6af9e5cd00000000250085fd?xsec_token=ABZexhlVMGUAHBDr6FqArJX--3GtriSE2luXnde1HJ9AE=&xsec_source=pc_collect",
+    "detected_language": "en",
+    "target_language": "English",
+    "content_style": "note",
+    "model": "gemini-3.6-flash",
+    "usage": {
+      "transcription": {
+        "provider": "gemini",
+        "model": "gemini-3.6-flash",
+        "candidates_token_count": 56,
+        "total_token_count": 116230
+      },
+      "generation": {
+        "model": "gemini-3.6-flash",
+        "completion_tokens": 470,
+        "prompt_tokens": 488,
+        "total_tokens": 3427
+      }
+    },
+    "created_at": "2026-11-27T17:22:55.865330+00:00",
+    "processing_mode": "audio_video"
+  },
+  "files": {
+    "records/audio-video/2026/11/understanding-key-concepts-in-effective-team-collaboration_20261127-172255/index.html": "70915e1ece0270de5859ea3546b2f91e2570fa9ecd64c5ff47e0d988145e9259"
+  },
+  "publication_commit_sha": null
+}
